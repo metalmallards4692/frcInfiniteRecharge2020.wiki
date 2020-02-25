@@ -1,6 +1,6 @@
 Welcome to the frcInfiniteRecharge2020 wiki!
 
-Need to add some notes here for the 2021 team.  
+Need to add some notes here for the 2021 and beyond team.  
 
 We use JAVA.  If you are a C++ guy/gal then feel free to follow all directions to use that language.
 
