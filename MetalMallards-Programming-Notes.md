@@ -12,15 +12,15 @@ You'll also have to make sure you're on the right version of JAVA on the laptop.
 
 You'll also want to create a new repository in GITHUB for the project and clone it on the laptop.  We run projects from the DOCUMENTS>GITHUB directory.  When in VSCODE, create new projects in this directory as well.  Don't save in the default workspace that it wants to use.  
 
-ROBORIO IMAGING TOOL
+## ROBORIO IMAGING TOOL
 Connect the RIO to the laptop using the USB cable.
 Should have a shortcut to this on the desktop.  Run it as administrator. (right click on the shortcut, run as admin).
 First thing to do is update the firmware.  When that is complete, click on FORMAT TARGET 
 
-DEPLOYING CODE TO THE RIO
+## DEPLOYING CODE TO THE RIO
 In VSCODE, click in the upper right corner of the window and choose to BUILD code.  If successful, click again and choose DEPLOY code.  If build does not complete, it's debug time.  
 
-GENERAL LAYOUT OF CODE
+## GENERAL LAYOUT OF CODE
 All constants are defined in ROBOTMAP. 
 All speed controllers and subsystems are initialized in the ROBOT file 
 All joysticks/gamepads/buttons are defined and connected to commands in OI file
