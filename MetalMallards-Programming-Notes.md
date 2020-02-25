@@ -28,3 +28,9 @@ All commands that are called by the controls in OI are in the COMMANDS directory
 All subsystems that are sent values from commands are in the SUBSYSTEMS directory
 
 When using past projects as examples, knowing these will help you follow the code.  
+
+## CREATE A TEST BED
+It's very helpful for the programmers to create a test bed as early as possible.  When you know about how many speed controllers you'll have, etc grab and old PDP(Power distribution panel), RoboRio, PCM(pneumatic control module), VRM (voltage regular module) and speed controllers.  Connect them (with help from the team working on electronics/wiring) and connect a battery.  At first you'll use the USB cable to communicate with the RIO, but as soon as you can get an old radio setup the better.  Then you can deploy code wirelessly.  
+
+## RADIO SETUP
+NEED TO ADD INSTRUCTIONS ON HOW TO SETUP RADIO
